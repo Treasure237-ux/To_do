@@ -1,5 +1,7 @@
+import utils.transport
+import utils.session
 is_running = True
-tasks = {1:"run", 2:"jog"}
+tasks = {1:"run", 2:"jog", 3:"sleep"}
 
 
 
